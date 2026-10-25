@@ -1,6 +1,6 @@
 # UAV Battery Simulator
 
-![version](https://img.shields.io/badge/version-1.0.0-blue)
+![version](https://img.shields.io/badge/version-1.0.1-blue)
 ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20(64--bit)-0078D6)
 ![license](https://img.shields.io/badge/license-Freeware-lightgrey)
 
@@ -81,8 +81,13 @@ is self-contained.
 
 ## Download
 
-Grab the latest version from the [Releases](../../releases) page — unzip
-and run `UAVBatterySim.exe`.
+1. Grab the latest `.zip` from the [Releases](../../releases) page.
+2. Extract it — you'll get a folder with three subfolders inside:
+   `bin`, `plugins`, and `translations`.
+3. Open the **`bin`** folder and run **`UAVBatterySim.exe`** from there.
+   (Don't move the exe out of this folder by itself — it needs the files
+   sitting next to it, plus the `plugins` and `translations` folders one
+   level up, to run.)
 
 This repo hosts downloads only; the source code is maintained privately.
 
